@@ -1233,10 +1233,10 @@
   {
    "id": "ae86",
    "name": "Toyota AE86 Trueno (Initial D)",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Flamestroke (CC-BY-4.0) / Ty 转换",
    "description": "AE86 自车模型：左右车门（后门信号联动同侧前门）、机盖、尾门、充电口动画，翻灯随大灯信号翻起发光，转向/刹车/雾灯/倒车灯随信号。约 9.0 万三角面。源模型 CC-BY-4.0 by Flamestroke。未上车验证。",
-   "changes": "效果改进版：AE86主贴图512→1024、车漆metallic0.25-0.30/roughness0.42-0.45克制反光防白光过曝，鹞式机身metallic0.22/roughness0.52，白背景预览重渲。base_sha256仍为占位，上车备份原厂包后替换。",
+   "changes": "修复贴图导入缓存与 Godot 3.2.2 兼容性（重新导入 7 张贴图）",
    "requires": {
     "cars": [
      "MODEL_3"
@@ -1251,38 +1251,38 @@
    "files": [
     {
      "path": ".import/aiCarPaint3.png-725192d2704ec1a85cbbb7e4a5a1c7a8.stex",
-     "size": 454016,
-     "sha256": "1772d1e9dc8003313e9caae9f869b222314a673a95f261e33280d8ad514ac8c6"
+     "size": 736629,
+     "sha256": "675eb4a8c6f50063abdab3a333d82d3e16ae740e56ab25efffe6924d2ee3484a"
     },
     {
      "path": ".import/blinker.png-8a2f868783480a6a1655cbf8e638e59d.stex",
-     "size": 105206,
-     "sha256": "0b6e5690686f6d0d064618a5712ef26911cc8b56a898acab5c4c5e8461db9879"
+     "size": 170821,
+     "sha256": "292c2aff294a495b443ba99f5bb96145c7d725aa893fd7900b0a976ac6bd06f8"
     },
     {
      "path": ".import/main.png-a0d1d75ac498e24780f8953c53a75b36.stex",
-     "size": 31484,
-     "sha256": "eecd53566730628cd57793f14e56d9845730461a41a5e59ff3883890287c1047"
+     "size": 81239,
+     "sha256": "d480775a4ce570795d492d0048c08ef99df4288438088737e8c78921088bfb9b"
     },
     {
      "path": ".import/nameplate.png-8bc81e6ee4c23c62fa44fba827937a20.stex",
-     "size": 251146,
-     "sha256": "bb353ebfc5433a2f46542687511ef528342d643dc4a7b2a747c0bb29b8f8c5a0"
+     "size": 376468,
+     "sha256": "80b765169743378cfc96324e3fec17cc697c089381ddfe9b07aef5333efe0bbf"
     },
     {
      "path": ".import/shadow.png-ade4c55360ef08db172554dc4922e50d.stex",
-     "size": 11074,
-     "sha256": "b9a0133f4bb27fd0484a545285000ecd05cf9883828cd45550f14b7bbfd1df4b"
+     "size": 19693,
+     "sha256": "87e416a07ac20f3af823f1ab3177fb9f3132c94ec0bd40a12b0131d7aafeb715"
     },
     {
      "path": ".import/taillight.png-2bfce34a1bcc96164d8e253a918776ba.stex",
-     "size": 223016,
-     "sha256": "6cb1600ab5ebb165369096c4cdd3ce4d5252ed346187765f57b8d60880f6e0cd"
+     "size": 350419,
+     "sha256": "3480580d73122b26fdcb9c6c3357012af395a73fe87c2e22b4e9b06ceabd4797"
     },
     {
      "path": ".import/turnlight.png-076cacd66eb250dfe364a5436ff3b3b1.stex",
-     "size": 105920,
-     "sha256": "d125c1ef6df758d8f345b416e8a697b4d03c781a5a9f1fa29041e021897e5edf"
+     "size": 162572,
+     "sha256": "7f330d51247d9fdc5b6eda8745f8a2be7f449f08c882d408c5462967f60faa97"
     },
     {
      "path": "Ego/3/Model_3.tscn",
@@ -1621,8 +1621,8 @@
     },
     {
      "path": "Ego/AE86/Textures/aiCarPaint3.png.import",
-     "size": 716,
-     "sha256": "27362672bbe7a2a97cc28850b98791072cb0e0ad8bde56b08d0effb962ec0770"
+     "size": 682,
+     "sha256": "2076b11cad9427a31e749d4480592a5e2676733a6b9bb79a3c09306195a480c1"
     },
     {
      "path": "Ego/AE86/Textures/blinker.png",
@@ -1631,8 +1631,8 @@
     },
     {
      "path": "Ego/AE86/Textures/blinker.png.import",
-     "size": 704,
-     "sha256": "f734cb6f5e448f7a0314f821fa9791ff026b27c687d7e074b170c1e506a1ad0a"
+     "size": 670,
+     "sha256": "bfcf518ddcc86dc3e2dccadf3cb45228d388497e941ee5337a0dcfc846fbd779"
     },
     {
      "path": "Ego/AE86/Textures/main.png",
@@ -1641,8 +1641,8 @@
     },
     {
      "path": "Ego/AE86/Textures/main.png.import",
-     "size": 695,
-     "sha256": "4418ef7254544f30bb8c704d7a68aa1299b428bdfa72df60546ee06e13e3b227"
+     "size": 661,
+     "sha256": "9095ef58f1ba9902942aaa198a247d223c6e9378377fbe3c75ca789e4d821170"
     },
     {
      "path": "Ego/AE86/Textures/nameplate.png",
@@ -1651,8 +1651,8 @@
     },
     {
      "path": "Ego/AE86/Textures/nameplate.png.import",
-     "size": 710,
-     "sha256": "7c8dfe1fd909b3d300d4cb08fd0348de856796c2be800f53f5cc6343ea077afc"
+     "size": 676,
+     "sha256": "941a67e0cc7897a13e5e91655f26893e558da3e366af0dadc59f8993048a943e"
     },
     {
      "path": "Ego/AE86/Textures/shadow.png",
@@ -1661,8 +1661,8 @@
     },
     {
      "path": "Ego/AE86/Textures/shadow.png.import",
-     "size": 701,
-     "sha256": "c930fe48e3bac94734b7667d523c44a7af9d201be840c3ad2e4888862bedb3c1"
+     "size": 667,
+     "sha256": "f6ccb9234ff159ab628340723a1a79632a9a5bf5d0ffb501901c6e2fd9edb3ee"
     },
     {
      "path": "Ego/AE86/Textures/taillight.png",
@@ -1671,8 +1671,8 @@
     },
     {
      "path": "Ego/AE86/Textures/taillight.png.import",
-     "size": 710,
-     "sha256": "cdfa0efc1e35030c26cb7d0a9a20c65574a19e1f6db1aba6fb81cec85aefff55"
+     "size": 676,
+     "sha256": "a754cd71eb795633e6a3cb354f668db3e774a1ba335b3fa5bb6332915420d98c"
     },
     {
      "path": "Ego/AE86/Textures/turnlight.png",
@@ -1681,8 +1681,8 @@
     },
     {
      "path": "Ego/AE86/Textures/turnlight.png.import",
-     "size": 710,
-     "sha256": "4274697673cac2e4f0e7ef6efd43e251d1e48b2420f7ed0372cdf52b5946a3d8"
+     "size": 676,
+     "sha256": "bcb6e355bffe30076a60e8cac6933fc658bc89d8c333e173b6325273893632b1"
     },
     {
      "path": "Ego/Wheels/Wheel_Pinwheel.tscn",
@@ -2074,7 +2074,7 @@
      }
     ]
    },
-   "download_size": 10269387,
+   "download_size": 10985128,
    "shot_titles": {},
    "needs": [
     "Ego/3/Chargeport.material",
@@ -2097,10 +2097,10 @@
   {
    "id": "harrier-gr7",
    "name": "Harrier GR7 鹞式战斗机",
-   "version": "1.5",
+   "version": "1.6",
    "author": "UraTera (CC BY) / Ty 转换",
    "description": "鹞式 GR7 自车模型：开门=起落架放下（关门收起）、前备箱=座舱盖开启、后备箱=减速板，转向=翼尖导航灯（左红右绿）、刹车=尾部红灯、倒车=尾部白灯、雾灯=编队灯。约 8.9 万三角面，机长 4.90m/翼展 2.30m 非等比缩放。源模型 CC BY by UraTera。未上车验证。",
-   "changes": "修复文件名兼容性：将 7 个含空格/西里尔字符的材质文件改为 ASCII 名称并同步资源引用；其余内容不变。",
+   "changes": "修复贴图导入缓存与 Godot 3.2.2 兼容性（重新导入 5 张贴图）",
    "requires": {
     "cars": [
      "MODEL_3"
@@ -2115,28 +2115,28 @@
    "files": [
     {
      "path": ".import/Mat_Arms.png-de6397ec4476751c2fce40f7fd0a2dce.stex",
-     "size": 130720,
-     "sha256": "6193e98b18fd262b55e6f5fd73b918acace9a4a27476e82e49c984f09ed305af"
+     "size": 228556,
+     "sha256": "7d31045425d9bfa07657bbe2b253b941b945b97ca1e97d1f5d8d059aae27dccd"
     },
     {
      "path": ".import/Mat_Details.png-b532175600b3de6962a08674b29d9643.stex",
-     "size": 494732,
-     "sha256": "cd756f7dd5e6e680858a76c34349315fb5e0130cc6caec88bb7a56799e44c4b5"
+     "size": 770701,
+     "sha256": "df718ffd00ef4d7a4090ff7ca24c7dc36481b3b15d9d9cb3014bc9bb84d0904f"
     },
     {
      "path": ".import/Mat_Pilot.png-7837f2fc3571ec193176a04b9aef7e72.stex",
-     "size": 1087150,
-     "sha256": "9cc35a00657d22e4fe9f0160c207b83a120c2b8d3aa43ebfade947229bb4868e"
+     "size": 1675090,
+     "sha256": "ed41c23af5d1840bba4a8c0741549101e578c0d86aeed6c60f149289caa8e40f"
     },
     {
      "path": ".import/Mat_Plane.png-3d2e3c441c1c30b492f8ec78983700f8.stex",
-     "size": 1350078,
-     "sha256": "e91b12c5f70a95fafc78cc74be88fe02116f4f2c0d384b24042df4936809c263"
+     "size": 1824431,
+     "sha256": "997933ab68f5f9cec532845def3abfab6ec0a018d5396acd4ebb9412295fdd64"
     },
     {
      "path": ".import/shadow.png-1bee27df4fbfbe704a42f366d8c636ab.stex",
-     "size": 11074,
-     "sha256": "b9a0133f4bb27fd0484a545285000ecd05cf9883828cd45550f14b7bbfd1df4b"
+     "size": 19693,
+     "sha256": "87e416a07ac20f3af823f1ab3177fb9f3132c94ec0bd40a12b0131d7aafeb715"
     },
     {
      "path": "Ego/3/Model_3.tscn",
@@ -2595,8 +2595,8 @@
     },
     {
      "path": "Ego/HarrierGR7/Textures/Mat_Arms.png.import",
-     "size": 713,
-     "sha256": "d40cd610361904e0cee5af0abb61a8ae0f81a01fb3ca14cb649994f5718d4e3e"
+     "size": 679,
+     "sha256": "b2e5758f19732d52d58a3494b8e7200935760bf750d854f23b5b6a053de5f695"
     },
     {
      "path": "Ego/HarrierGR7/Textures/Mat_Details.png",
@@ -2605,8 +2605,8 @@
     },
     {
      "path": "Ego/HarrierGR7/Textures/Mat_Details.png.import",
-     "size": 722,
-     "sha256": "d27a53c4f305f011fa99e61783f61252f2ddbd8a317eeae0654c7f8db277c926"
+     "size": 688,
+     "sha256": "93abb9938fa7db0363d6d8c2c1b4796ccec8f9aaeb9e1505205bfc07df9aca2e"
     },
     {
      "path": "Ego/HarrierGR7/Textures/Mat_Pilot.png",
@@ -2615,8 +2615,8 @@
     },
     {
      "path": "Ego/HarrierGR7/Textures/Mat_Pilot.png.import",
-     "size": 716,
-     "sha256": "d753403b46eb1e6e151ab71c954b14a6f5953a674f4bb93700b38692db735f81"
+     "size": 682,
+     "sha256": "08238c6a6616bf705ee48462138f110ed305c375d598bf539d722f55db61e112"
     },
     {
      "path": "Ego/HarrierGR7/Textures/Mat_Plane.png",
@@ -2625,8 +2625,8 @@
     },
     {
      "path": "Ego/HarrierGR7/Textures/Mat_Plane.png.import",
-     "size": 716,
-     "sha256": "8966e7a9421c5566348f0f669309106f49f039e0cd48ece4394e118cc31983ca"
+     "size": 682,
+     "sha256": "f76f04e08cd89dc7f6b1027d0a2b4fbf90a5f035f153614543e436c64d2dde03"
     },
     {
      "path": "Ego/HarrierGR7/Textures/shadow.png",
@@ -2635,8 +2635,8 @@
     },
     {
      "path": "Ego/HarrierGR7/Textures/shadow.png.import",
-     "size": 707,
-     "sha256": "76cc74ba1c56de22c037f67b2fcd46568151f7c4d6f4a7fb30eccdb69e56654c"
+     "size": 673,
+     "sha256": "5a47284aa2fb44d358551bc5df5c1c824eab821c38ce3bbd8884bc0b8b6fd143"
     },
     {
      "path": "Ego/Wheels/Wheel_Pinwheel.tscn",
@@ -3028,7 +3028,7 @@
      }
     ]
    },
-   "download_size": 15666264,
+   "download_size": 17110811,
    "shot_titles": {},
    "needs": [
     "Ego/3/Chargeport.material",
