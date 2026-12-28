@@ -1194,25 +1194,27 @@
     "shots": [
      {
       "title": "关闭状态",
-      "path": "models/cybertruck/preview/shot_closed.png",
-      "size": 208380,
-      "sha256": "80997490f72b3861850ea1d05fbb1f94ecedbe81b1bdb97090d42e880337a224"
+      "path": "models/cybertruck/preview/shot_closed.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
      },
      {
       "title": "开门/前后备箱",
-      "path": "models/cybertruck/preview/shot_open.png",
-      "size": 152437,
-      "sha256": "259d351ee1381f0abca574fe173312f6a2b0ac135b4551a6a51e6db82ee008a3"
+      "path": "models/cybertruck/preview/shot_open.jpg",
+      "size": 85562,
+      "sha256": "e32bc81356a557d7686ce13143f27586c5cc99c578d80ba9e66c737348e8fd60"
      },
      {
       "title": "车轮",
-      "path": "models/cybertruck/preview/shot_wheel.png",
-      "size": 195717,
-      "sha256": "4d11caceee08e8098aa62cdf2d034aaeb83931f81c551638e3ee8888cc3c1d98"
+      "path": "models/cybertruck/preview/shot_wheel.jpg",
+      "size": 75053,
+      "sha256": "5e2684726d85ca75cbb91a5328320c845b9fb5408b7763adf633781544e94486"
      }
     ]
    },
-   "download_size": 13307219
+   "download_size": 13307219,
+   "shot_titles": {},
+   "needs": {}
   },
   {
    "id": "ae86",
@@ -2042,25 +2044,27 @@
     "shots": [
      {
       "title": "关闭状态",
-      "path": "models/ae86/preview/shot_closed.png",
-      "size": 312986,
-      "sha256": "f3327f8712c0c74e70264c1447168eb9b0dcf82a5fc6cf6a904a96ce1d1137e3"
+      "path": "models/ae86/preview/shot_closed.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
      },
      {
       "title": "开门/机盖/尾门/翻灯",
-      "path": "models/ae86/preview/shot_open.png",
-      "size": 64379,
-      "sha256": "e6e48711e4374fee62d0d41507173fbc8314bb104771d23bfcc5b1f0d3b88422"
+      "path": "models/ae86/preview/shot_open.jpg",
+      "size": 49945,
+      "sha256": "262fe16855bfc225a9d707c2d72e3aa6c1780e913b7fd860ad3c824b9b7d1a36"
      },
      {
       "title": "侧面",
-      "path": "models/ae86/preview/shot_side.png",
-      "size": 30316,
-      "sha256": "23ab3a4e6f5375c69cf2bf0545b6aab24d3e91d426b5ea3e01192c869abeafab"
+      "path": "models/ae86/preview/shot_side.jpg",
+      "size": 29652,
+      "sha256": "d6a903de0a012e7a2b820d27eb1934ca07822072004790cc830963283667776d"
      }
     ]
    },
-   "download_size": 9460678
+   "download_size": 9460678,
+   "shot_titles": {},
+   "needs": {}
   },
   {
    "id": "harrier-gr7",
@@ -2980,25 +2984,27 @@
     "shots": [
      {
       "title": "起落架放下",
-      "path": "models/harrier-gr7/preview/shot_closed.png",
-      "size": 360098,
-      "sha256": "1060c218d186305631a0b819359f90648f13426c4f7479b95b9e79ae01fc18bc"
+      "path": "models/harrier-gr7/preview/shot_closed.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
      },
      {
       "title": "起落架收起/座舱盖开启",
-      "path": "models/harrier-gr7/preview/shot_open.png",
-      "size": 85863,
-      "sha256": "ec086543d0b18a9e8856a2b7cb19cc52b239a8f7f8865ac99f308659c2127e41"
+      "path": "models/harrier-gr7/preview/shot_open.jpg",
+      "size": 31101,
+      "sha256": "0a1bcc6c67124890086d0b24fac156e6cdcf28197bb6f2e5ac6d6dc4a838fa8e"
      },
      {
       "title": "俯视",
-      "path": "models/harrier-gr7/preview/shot_top.png",
-      "size": 43132,
-      "sha256": "a38f6964b174bf450851850a7c5cf42c098a32296d80bbaa8e4b926d25a59b04"
+      "path": "models/harrier-gr7/preview/shot_top.jpg",
+      "size": 22691,
+      "sha256": "a12740210a8e3cce6896150f6f00d11ed2fbeded53587f89096ab1295f74c356"
      }
     ]
    },
-   "download_size": 15890374
+   "download_size": 15890374,
+   "shot_titles": {},
+   "needs": {}
   }
  ]
 }
