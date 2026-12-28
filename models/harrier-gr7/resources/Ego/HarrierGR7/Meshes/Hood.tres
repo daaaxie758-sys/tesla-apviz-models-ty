@@ -1,6 +1,6 @@
 [gd_resource type="ArrayMesh" load_steps=3 format=2]
-[ext_resource path="res://Ego/HarrierGR7/Materials/Glass Фонарь.tres" type="Material" id=1]
-[ext_resource path="res://Ego/HarrierGR7/Materials/Mat Plane.tres" type="Material" id=2]
+[ext_resource path="res://Ego/HarrierGR7/Materials/Glass_Fonar.tres" type="Material" id=1]
+[ext_resource path="res://Ego/HarrierGR7/Materials/Mat_Plane.tres" type="Material" id=2]
 
 [resource]
 surfaces/0 = {

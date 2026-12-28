@@ -2097,10 +2097,10 @@
   {
    "id": "harrier-gr7",
    "name": "Harrier GR7 鹞式战斗机",
-   "version": "1.4",
+   "version": "1.5",
    "author": "UraTera (CC BY) / Ty 转换",
    "description": "鹞式 GR7 自车模型：开门=起落架放下（关门收起）、前备箱=座舱盖开启、后备箱=减速板，转向=翼尖导航灯（左红右绿）、刹车=尾部红灯、倒车=尾部白灯、雾灯=编队灯。约 8.9 万三角面，机长 4.90m/翼展 2.30m 非等比缩放。源模型 CC BY by UraTera。未上车验证。",
-   "changes": "效果改进版：AE86主贴图512→1024、车漆metallic0.25-0.30/roughness0.42-0.45克制反光防白光过曝，鹞式机身metallic0.22/roughness0.52，白背景预览重渲。base_sha256仍为占位，上车备份原厂包后替换。",
+   "changes": "修复文件名兼容性：将 7 个含空格/西里尔字符的材质文件改为 ASCII 名称并同步资源引用；其余内容不变。",
    "requires": {
     "cars": [
      "MODEL_3"
@@ -2154,17 +2154,17 @@
      "sha256": "c6e05841b1894b89f9bb4967ee0759fa9e93f69ed7203f3e033a1dd945b32ab8"
     },
     {
-     "path": "Ego/HarrierGR7/Materials/Glass Огонь.tres",
+     "path": "Ego/HarrierGR7/Materials/Glass_Ogon.tres",
      "size": 223,
      "sha256": "a83a60d3dfc91a914b431023673aa11265fdcf1de0598bced60b1635f4e8ce1d"
     },
     {
-     "path": "Ego/HarrierGR7/Materials/Glass Прицел.tres",
+     "path": "Ego/HarrierGR7/Materials/Glass_Sight.tres",
      "size": 223,
      "sha256": "fd3b5c9159b1dc05f90f1e2296f03de7455b4b46395242e7340458e854f942c4"
     },
     {
-     "path": "Ego/HarrierGR7/Materials/Glass Фонарь.tres",
+     "path": "Ego/HarrierGR7/Materials/Glass_Fonar.tres",
      "size": 223,
      "sha256": "258a00f52f68331fef923a71d0c201356ace203284ccac3278f256d4c0dba616"
     },
@@ -2199,22 +2199,22 @@
      "sha256": "d9a8a28a15c51da403a4e9e2e49a1449109e063cd4ae295e9d4d341b7528c970"
     },
     {
-     "path": "Ego/HarrierGR7/Materials/Mat Arms.tres",
+     "path": "Ego/HarrierGR7/Materials/Mat_Arms.tres",
      "size": 331,
      "sha256": "afb6da9b9fccdfac62babca75bf4c6030a63ae2d53458c0ce6bdde90b3985e49"
     },
     {
-     "path": "Ego/HarrierGR7/Materials/Mat Details.tres",
+     "path": "Ego/HarrierGR7/Materials/Mat_Details.tres",
      "size": 334,
      "sha256": "7e5821241796e54752846aa2cefe2af8270b38dde349e4d41e56871ffe8e2a9e"
     },
     {
-     "path": "Ego/HarrierGR7/Materials/Mat Pilot.tres",
+     "path": "Ego/HarrierGR7/Materials/Mat_Pilot.tres",
      "size": 332,
      "sha256": "b2fad09173acdd329eed5edf0ceae6c9e0f33d3389e9b9fcbd384b9004d9c633"
     },
     {
-     "path": "Ego/HarrierGR7/Materials/Mat Plane.tres",
+     "path": "Ego/HarrierGR7/Materials/Mat_Plane.tres",
      "size": 332,
      "sha256": "974229557ef407198b88b3493bdac6c9844f03c7ff094f847987925ab3680453"
     },
@@ -2225,8 +2225,8 @@
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Body.tres",
-     "size": 4677274,
-     "sha256": "ecc962f0d3d09db8a2d2d8fa60cd50cdc42a12b6eb98c265e7ccca132b3e8df8"
+     "size": 4677267,
+     "sha256": "d9ab2a23346829a42ad4a18fe6bc4a0278200bcb34db9da0a0f978a5c61daafc"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Brake_All.tres",
@@ -2256,7 +2256,7 @@
     {
      "path": "Ego/HarrierGR7/Meshes/ChargeCap.tres",
      "size": 2768,
-     "sha256": "bf7d65725407fc6e5fc761235aca78ec8022ad95e597438548687815559bcc93"
+     "sha256": "b66447a6cad416d8711ab9abb5f0626245caedacd1f176a43e0a0af4c52c5b42"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/ChargeportLight.tres",
@@ -2266,7 +2266,7 @@
     {
      "path": "Ego/HarrierGR7/Meshes/DRL.tres",
      "size": 218716,
-     "sha256": "975256e5dee8ed0ffe1a9b52acdcadab79f208c2e385c26067ca4021d0b61516"
+     "sha256": "2310fd2454c927fc8a359be0ffdf9a1e09d7321cad1e43a075ce22399cf2dd55"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Door_LF.tres",
@@ -2301,7 +2301,7 @@
     {
      "path": "Ego/HarrierGR7/Meshes/FogFront.tres",
      "size": 218716,
-     "sha256": "975256e5dee8ed0ffe1a9b52acdcadab79f208c2e385c26067ca4021d0b61516"
+     "sha256": "2310fd2454c927fc8a359be0ffdf9a1e09d7321cad1e43a075ce22399cf2dd55"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/FogRear_L.tres",
@@ -2316,182 +2316,182 @@
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_1.tres",
      "size": 397366,
-     "sha256": "591d658fe78638b453df64bb4785c97b8e6c346d268ee3ff85334d27d5d62b1f"
+     "sha256": "d46321bc6090887839c264e3dc7b07731fba97ecfab77283fd56b6fa5f6db0e7"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_10.tres",
      "size": 15806,
-     "sha256": "0249d855bd8ebb0871dd8c4126455c614c41bd259e332ecf2eb5a1a89b137d5e"
+     "sha256": "08b6f64b527494ff5fdda547d6ab3081ee3884cadfe6015e6e50cb9f08030243"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_11.tres",
      "size": 426722,
-     "sha256": "650886ed19c3cec8dd76af4f732804ed1c9d82b9d3e4abff08cfc3288f59402a"
+     "sha256": "4e597c72e3fb957dffc9e2e46063dc85ea9c27bd54dcbb86878f8c07c74454b0"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_12.tres",
      "size": 164802,
-     "sha256": "2079e6a939598001cddd19cf8aa4c65977fb1b66d5d03dd74860cc89cad2849b"
+     "sha256": "3141cfcb0b3999c73b4d83b43d29e6ad746a7790ee13c57e576668ebbf6913c0"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_13.tres",
      "size": 28568,
-     "sha256": "56a4d6376e4b830bdfc9df99e94ab50234889cfe905116cf37ba33d263505ae8"
+     "sha256": "b10275d6d431530711d450eabfe3906dbc2a53fcf7609c63aae25873745bfecb"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_14.tres",
      "size": 43115,
-     "sha256": "0ea2c6131e9a50c72806583e4c16cb09d83fb3669b5ce803f1db728b0f59435c"
+     "sha256": "0de9877e1928dcbc4ad38ee429b815e0d32b26f11360a8a58e89025a635cfb54"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_15.tres",
      "size": 494024,
-     "sha256": "ac0c3ae6e7026e1ed30aa5d4ef1647033463d665fb3ab9c24f164bc5c843b603"
+     "sha256": "01b3a1e09d019d89c3586d2848329af82fce1936dd25472525bb0e51080f645a"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_16.tres",
      "size": 78609,
-     "sha256": "74c4dd5a0a82001d27cf94f136eaecc6e4718fbf1221671f66c489db4a7842b1"
+     "sha256": "e4b9dcb425b4920d9a63d62cc3e2b628f6c8cf65205dba1be46250bfadeb2248"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_17.tres",
      "size": 15489,
-     "sha256": "a4bc9d0a1bb55f37a9721a56ede0c488403bfdfb8284637154e3901cdcbfcfe2"
+     "sha256": "d9347b833224529790b80bdca53bfe6c429b38e54d1355d8392f4593d75987d2"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_18.tres",
      "size": 38068,
-     "sha256": "25ea6519eda24f7482080293ec4578f862796bb365e4b920670f0093e42a562b"
+     "sha256": "48fe09146228b576591c0dc971dc9ae85d56ded64813aa3f5c1cdf401df03215"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_19.tres",
      "size": 164887,
-     "sha256": "9eacea54392708b547006d3d940a3f101e4dc7690c78215fdcec9495cc7f2dc7"
+     "sha256": "9394472406b9b8123f084982193634b26c98cbba8636a6f11aff2cc87eae05aa"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_2.tres",
      "size": 425992,
-     "sha256": "4e1b050a3deddc1a63dd7a66d1b4cec03a3aa96c186bdd569361e6c11e55e6bc"
+     "sha256": "2a570d5003c3584a49b6c2616d8d7da5c7f487a78002a6f75759dc1ae9dd2153"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_20.tres",
      "size": 28567,
-     "sha256": "816c4568693ad111d94be9655e23544f9bfd4083205ca17348c459215bc425b7"
+     "sha256": "cfdd5462e095495ffc877d4cb3f3f16c1fdedbeafc71dc2930f75e9fdb229e80"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_21.tres",
      "size": 43126,
-     "sha256": "ab41ff6e131481eb7e2f0c4787be4ab8164b426c47fe1723ca20bafbf44d3f7f"
+     "sha256": "7672a4813e08c6af0c3b99f18cbbf8b623a266e52dda34aac2a468c1d72f0e39"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_22.tres",
      "size": 493978,
-     "sha256": "9600a9afdc0f6eba352522d58c85386cf90689b20bf192f75d44f9ba92624ef8"
+     "sha256": "673fc188b83c5e5b068e3d70a331408a8979b796f507c89daeed7e05276446b8"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_23.tres",
      "size": 78669,
-     "sha256": "6a964a245148ae044ed6161eabaf5d6eda8e94351e9b5784df13afab1b974cce"
+     "sha256": "f97feed1c0524840b2dfa0c87a077e23bd5483da1457b7eb05307122e44db1e0"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_24.tres",
      "size": 15499,
-     "sha256": "7037d83c287941e639419215456d3c44ef1b42a81d43caca1c1338ebf0cc3bd7"
+     "sha256": "43ea25f9c36a1ead6442d1aabf4c300506f875aa0f36381e31d0c070ebd19b28"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_25.tres",
      "size": 38057,
-     "sha256": "84654e4c7d553be42e683de277026218a8ec461ffd6071e6822472907d04d1ef"
+     "sha256": "a08f9024be30398525e916211a5e1c1079988aad8aa8ce6d1aa28fd6e506983c"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_27.tres",
      "size": 8999,
-     "sha256": "8528939a4a938e2b154e0d83a0decc5280d5b640d4f22c629be0087edc1d4ea7"
+     "sha256": "b8af14ce21770baf0ecba648069a0d3096befdc9baffd5d63c3c7376f200e81c"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_29.tres",
      "size": 9043,
-     "sha256": "9b06934395d5006980aa61c87f78f08ac381d010cb550b6b9ec1b27ead4bd87c"
+     "sha256": "a716501bfc02b7454c47c99eecee3aa3bbd7ed1344563b4ce50af6c7fbbbfb10"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_31.tres",
      "size": 7104,
-     "sha256": "9d11241628b6dc205eaefe68785975eb85cfd02f5e2c99dbb1ad39a4bc7fec75"
+     "sha256": "53b9112db037cbb0d5ef68d7b88e4d58f08a5eb97ee8973bbc31f9a0dff8b347"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_33.tres",
      "size": 7117,
-     "sha256": "692ebc5731179ab269fa5978ef9bd32c141d7da2c1dbb4d2af82f342400e96cc"
+     "sha256": "3c60a5f541cecbc057f4bab6cc89ef9a5c1d02245b77b87c248ac3fdac5dad31"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_35.tres",
      "size": 17610,
-     "sha256": "646b3119fac86c8a8c45ec7be92590980a94dfbe731e9f4212548fd17293c896"
+     "sha256": "c9ff31da916205cd9e633e9fcf80acdd88d317532d8066f61dd3ec208c5e3ca9"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_37.tres",
      "size": 17712,
-     "sha256": "11326de3821fef2e969bbff0b11322a20639fa5bd11284d7a77f59250ccb285c"
+     "sha256": "c04730ad25512f1567031d72e4a36db31ded58b31d7a41ab78d0281564baf399"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_39.tres",
      "size": 17610,
-     "sha256": "646b3119fac86c8a8c45ec7be92590980a94dfbe731e9f4212548fd17293c896"
+     "sha256": "c9ff31da916205cd9e633e9fcf80acdd88d317532d8066f61dd3ec208c5e3ca9"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_4.tres",
      "size": 15814,
-     "sha256": "27b56e6bafa5b02d34033dfa220c6430fdffcd72c0a40086c2ecbc287dec0b2a"
+     "sha256": "b33706e17b8eeb8d432dde0ce2847e9dc53e5b5a0ac88c6334b17e1ce837b75b"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_41.tres",
      "size": 17712,
-     "sha256": "30a30811e4fdc860aab43812db1adb289f1618fa0bac2565e9a651e18eafc81d"
+     "sha256": "390426130e4bfb98e1db426cd541c637cfc7c674574f329f8524577087e1be53"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_43.tres",
      "size": 10252,
-     "sha256": "f4fd538a4582b2365fcc4da4660257b96dad97ecf69a7adf4b788a744533ce6b"
+     "sha256": "79c7521c65ab31f5c1b677236cd28aea2b1204537e94baecef8098cc4f6c426c"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_45.tres",
      "size": 11881,
-     "sha256": "010ece4510b875e3f489106fccd33bb671ce0108a33214aa2c83dc2089fdea48"
+     "sha256": "114edaf4a6b83afe7b01f4a364ddcdb6fd4d963e355d2d649792f889c674f8c0"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_47.tres",
      "size": 10259,
-     "sha256": "5446fc0a8b31b03004204d3d98adb6a4748aed9be3c12534a6637adb0215315d"
+     "sha256": "7625eb496070c68bd6f8beba91b44a6d43ef513935b5a5509a3f8f7dbebeb26b"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_49.tres",
      "size": 11888,
-     "sha256": "671eda4d56a29e52927a62381ea7c0337efec46c40f27d0abd45db43d62288f8"
+     "sha256": "703124cdc764149fb70f3103ba6cf6dc262ec73c561c998c804f418a4a9721d5"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_5.tres",
-     "size": 129275,
-     "sha256": "f798d29efde98d05bffdf731e49732f70bb1e80f8ed23f5ef773eaa840b3ab5f"
+     "size": 129268,
+     "sha256": "ef3ce5d2aa882bd79287236587e5f35c0bca44b7bc5dedc074f657ebc9117296"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_6.tres",
      "size": 10861,
-     "sha256": "f1e74869122d0ac40205792a5e940bcd0ca6347f1af52fae7514085af6fc1274"
+     "sha256": "25bdde1f9ab6c436bd8c6ec118846b9cdc1afcce6c5789e5c36d6eb7c0ee021d"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_7.tres",
      "size": 15649,
-     "sha256": "fd4f519561a259e9d551ea041be7a45e92902373f11afcb681667bc3d14b0e12"
+     "sha256": "5468accaa9d93de069a69ebcf0cdfa46da0f21c97aa5e9b4eb8d56e875bedaca"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_8.tres",
      "size": 14436,
-     "sha256": "87658bc2872d3c2f081e9617717868c73933609126b1f441f8a7561babcd3bbe"
+     "sha256": "7c0169e932f032966a5ca4969e90b80a3a9b3aa6fefbbfa0d1c808879fe5f325"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Gear_9.tres",
      "size": 20576,
-     "sha256": "56291fad108dac6a64e3d35bb4ff88dc633086d33f37c4311720ee4ae4e9fda0"
+     "sha256": "00ff48e6fb1ab14a82539da06d721a86a3d1e218a5a7092835d5ff65b1bb1240"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Headlights.tres",
@@ -2505,8 +2505,8 @@
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Hood.tres",
-     "size": 249749,
-     "sha256": "9a555414778fc0a1e9e0cef8fa18538cff46139438a86c11d1970c3aef89e9d7"
+     "size": 249742,
+     "sha256": "d4e43556fdc62a00fed35383d8b0abb5b7ab9050e32364d371b32f23a3042e4a"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/LightsTrunk.tres",
@@ -2526,7 +2526,7 @@
     {
      "path": "Ego/HarrierGR7/Meshes/ParkLights.tres",
      "size": 218716,
-     "sha256": "975256e5dee8ed0ffe1a9b52acdcadab79f208c2e385c26067ca4021d0b61516"
+     "sha256": "2310fd2454c927fc8a359be0ffdf9a1e09d7321cad1e43a075ce22399cf2dd55"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Reverse_L.tres",
@@ -2551,7 +2551,7 @@
     {
      "path": "Ego/HarrierGR7/Meshes/Trunk.tres",
      "size": 34085,
-     "sha256": "d3b05ec2cdc3eead36b640c4f6b7a02aebcad9762f6158369919984ce0360492"
+     "sha256": "fa7340f485ad68751472960117b297d2e48280c87fe456e4455aa57911b9066d"
     },
     {
      "path": "Ego/HarrierGR7/Meshes/Turn_FL.tres",
@@ -3028,7 +3028,7 @@
      }
     ]
    },
-   "download_size": 15666285,
+   "download_size": 15666264,
    "shot_titles": {},
    "needs": [
     "Ego/3/Chargeport.material",
