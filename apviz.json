@@ -4,7 +4,7 @@
   {
    "id": "cybertruck",
    "name": "Cybertruck 金属A档",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Ty / 钢铁侠",
    "description": "Cybertruck 自车模型：四门、前备箱、尾门、车窗、后视镜、充电口动画，灯光随车机信号。适配 2020 Model 3 Intel MCU2 固件 2025.45.32.1，未上车验证。",
    "changes": "首版：由 Cybertruck 金属A档包转换为 MCU2-Model-Manager 订阅格式。base_sha256 为占位，连车备份原厂包后替换为实车哈希再发布。",
@@ -12,11 +12,9 @@
     "cars": [
      "MODEL_3"
     ],
-    "wheels": [
-     "PINWHEEL_18"
-    ],
     "base_sha256": [
-     "0000000000000000000000000000000000000000000000000000000000000000"
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
+     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
     ]
    },
    "root": "models/cybertruck/resources",
@@ -1212,14 +1210,30 @@
      }
     ]
    },
-   "download_size": 13307219,
+   "download_size": 12750685,
    "shot_titles": {},
-   "needs": {}
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ]
   },
   {
    "id": "ae86",
    "name": "Toyota AE86 Trueno (Initial D)",
-   "version": "1.3",
+   "version": "1.4",
    "author": "Flamestroke (CC-BY-4.0) / Ty 转换",
    "description": "AE86 自车模型：左右车门（后门信号联动同侧前门）、机盖、尾门、充电口动画，翻灯随大灯信号翻起发光，转向/刹车/雾灯/倒车灯随信号。约 9.0 万三角面。源模型 CC-BY-4.0 by Flamestroke。未上车验证。",
    "changes": "效果改进版：AE86主贴图512→1024、车漆metallic0.25-0.30/roughness0.42-0.45克制反光防白光过曝，鹞式机身metallic0.22/roughness0.52，白背景预览重渲。base_sha256仍为占位，上车备份原厂包后替换。",
@@ -1227,11 +1241,9 @@
     "cars": [
      "MODEL_3"
     ],
-    "wheels": [
-     "PINWHEEL_18"
-    ],
     "base_sha256": [
-     "0000000000000000000000000000000000000000000000000000000000000000"
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
+     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
     ]
    },
    "root": "models/ae86/resources",
@@ -2062,14 +2074,30 @@
      }
     ]
    },
-   "download_size": 9460678,
+   "download_size": 10269387,
    "shot_titles": {},
-   "needs": {}
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ]
   },
   {
    "id": "harrier-gr7",
    "name": "Harrier GR7 鹞式战斗机",
-   "version": "1.3",
+   "version": "1.4",
    "author": "UraTera (CC BY) / Ty 转换",
    "description": "鹞式 GR7 自车模型：开门=起落架放下（关门收起）、前备箱=座舱盖开启、后备箱=减速板，转向=翼尖导航灯（左红右绿）、刹车=尾部红灯、倒车=尾部白灯、雾灯=编队灯。约 8.9 万三角面，机长 4.90m/翼展 2.30m 非等比缩放。源模型 CC BY by UraTera。未上车验证。",
    "changes": "效果改进版：AE86主贴图512→1024、车漆metallic0.25-0.30/roughness0.42-0.45克制反光防白光过曝，鹞式机身metallic0.22/roughness0.52，白背景预览重渲。base_sha256仍为占位，上车备份原厂包后替换。",
@@ -2077,11 +2105,9 @@
     "cars": [
      "MODEL_3"
     ],
-    "wheels": [
-     "PINWHEEL_18"
-    ],
     "base_sha256": [
-     "0000000000000000000000000000000000000000000000000000000000000000"
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
+     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
     ]
    },
    "root": "models/harrier-gr7/resources",
@@ -3002,9 +3028,25 @@
      }
     ]
    },
-   "download_size": 15890374,
+   "download_size": 15666285,
    "shot_titles": {},
-   "needs": {}
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ]
   }
  ]
 }
