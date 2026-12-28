@@ -2097,10 +2097,10 @@
   {
    "id": "harrier-gr7",
    "name": "Harrier GR7 鹞式战斗机",
-   "version": "1.6",
+   "version": "1.7",
    "author": "UraTera (CC BY) / Ty 转换",
    "description": "鹞式 GR7 自车模型：开门=起落架放下（关门收起）、前备箱=座舱盖开启、后备箱=减速板，转向=翼尖导航灯（左红右绿）、刹车=尾部红灯、倒车=尾部白灯、雾灯=编队灯。约 8.9 万三角面，机长 4.90m/翼展 2.30m 非等比缩放。源模型 CC BY by UraTera。未上车验证。",
-   "changes": "修复贴图导入缓存与 Godot 3.2.2 兼容性（重新导入 5 张贴图）",
+   "changes": "去掉原厂车轮显示：覆盖全部 15 个车轮场景为空占位（飞机不再带特斯拉轮毂）",
    "requires": {
     "cars": [
      "MODEL_3"
@@ -2642,6 +2642,76 @@
      "path": "Ego/Wheels/Wheel_Pinwheel.tscn",
      "size": 445,
      "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Apollo.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Apollo_19_Metallic_Shadow.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_D50.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_E41.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Gemini.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Induction.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Pinwheel_No_Cap.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Pinwheel_Refresh.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Stiletto_Armor_Black.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Stiletto_Dark.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Stiletto_Refresh.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Stiletto_Silver.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Uberturbine.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_ZeroG.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
     }
    ],
    "preview": {
@@ -3028,7 +3098,7 @@
      }
     ]
    },
-   "download_size": 17110811,
+   "download_size": 17117041,
    "shot_titles": {},
    "needs": [
     "Ego/3/Chargeport.material",
