@@ -1,26 +1,40 @@
-# tesla-apviz-ty
+# tesla-apviz-models-ty（老款 Model Y / Intel MCU2 适配）
 
-Ty 的 MCU2 自车模型订阅仓库（本地转换，未发布）。
+基于 [Zhangtaiy/tesla-apviz-models-ty](https://github.com/Zhangtaiy/tesla-apviz-models-ty) 转换的三个自车模型，
+按老款 Model Y（Intel Atom MCU2）的 `Ego/Y/Model_Y_High.tscn` + `Model_Y.gd` 适配：
 
-## 待办（连车时）
+- Cybertruck 金属A档（`cybertruck`，1.4-y-old）
+- Toyota AE86 Trueno (Initial D)（`ae86`，1.6-y-old）
+- Harrier GR7 鹞式战斗机（`harrier-gr7`，1.8-y-old）
 
-1. 备份原厂 ap_visualization.zip，算 SHA-256，替换 apviz.json 里占位的 base_sha256（全零）。
-2. 确认车机轮毂配置是否为 PINWHEEL_18；不是则改 requires.wheels 并核对轮子场景。
-3. 确认后再发布到 GitHub/GitLab，在 MCU2-Model-Manager 订阅页添加仓库链接。
+## 适配内容
 
-模型：Cybertruck 金属A档，161 个增量文件（Ego/ + .import/），四门/前备箱/尾门/充电口动画，灯光随信号。未上车验证，停车操作，重启恢复原厂。
+- 自车场景 `Ego/3/Model_3.tscn` → `Ego/Y/Model_Y_High.tscn`；
+- 根脚本 `Model_3.gd` → `Model_Y.gd`；
+- `local_dir` → `Ego/Y`，`wheel_type` → `5`；
+- 补老款 Y 根属性：`max_skin_alpha`、`charge_cap_right_*`、`brake_lights_trunk_global_path`；
+- 添加三个隐藏占位节点（`Charge_Cap_Right`、`Charge_Cap_Right_GLOBAL`、`Brake_Lights_Center_GLOBAL`）；
+- `wheel_model_path_override` 指向各模型自带的 `Ego/Wheels/Wheel_Pinwheel.tscn`（不依赖车上的轮毂配置）；
+- `requires.cars = ["MODEL_Y"]`，`base_sha256 = de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce`。
 
-## Toyota AE86 Trueno (Initial D)
+## 来源与致谢
 
-- 源模型：[Toyota Trueno AE86 (Initial D)](https://sketchfab.com/3d-models/toyota-trueno-ae86-initial-d-40c0a445f8fa42568c7ecf208b6d97bd) by **Flamestroke**，授权 **CC-BY-4.0**（使用时保留署名）。
-- 转换：157,349 → 渲染约 **90,043 三角面**（车身/车门/机盖/尾门/灯约 55.8k + 4×车轮 7,981 + 4×刹车 592）。轮子顶点聚类减面保 UV；非等比缩放至长 5.34m / 宽 1.95m / 高 1.63m，对齐 Model 3 占地。
-- 映射：左/右车门→同侧车门（后门信号联动同侧前门）；前备箱→机盖上翻 50°；后备箱→尾门上翻 55°；大灯→翻灯翻起姿态显形 + 灯泡发光（关灯时只剩闭合灯盖）；DRL/示宽→前角灯；转向→保险杠转向灯+角灯分左右；刹车/尾灯→尾灯；雾灯→前雾灯；倒车/后雾→尾部新增小灯面；充电口→左后翼子板新增小盖+指示灯。车窗/后视镜无独立动画（镜体随车门），保留空节点防报错。
-- 未上车验证：枢轴角度、贴图 GDST/WebP stex 格式、翻灯显形方式需实车确认。
+- 适配基础仓库：[Zhangtaiy/tesla-apviz-models-ty](https://github.com/Zhangtaiy/tesla-apviz-models-ty)（上游 README 标注三个模型均**未上车验证**）；
+- Toyota AE86 Trueno (Initial D)：Sketchfab 模型 by Flamestroke，CC-BY-4.0（来自上游 README）；
+- Harrier GR7：Sketchfab 模型 by UraTera，CC BY（来自上游 README）；
+- Cybertruck：来自上游仓库（来源说明以上游 README 为准）。
 
-## Harrier GR7 鹞式战斗机
+模型版权归原作者所有，使用/再分发时请遵守上游各模型的许可与署名要求。
 
-- 源模型：[Harrier GR7](https://sketchfab.com/3d-models/harrier-gr7-7c274e5c4e4145af86c479aa73e7f027) by **UraTera**，授权 **CC BY**（使用时保留署名）。
-- 转换：174,353 → 渲染约 **89,064 三角面**。拆掉武器挂载（Sidewinder/Matra/BL755）、挂架、副油箱、飞行员/座椅/座舱内饰等约 4.7 万面，其余顶点聚类减面至 70%。非等比缩放：机长 4.90m / 翼展 2.30m / 高 1.32m（等比则翼展超车宽或机长过短，取舍为压翼展）。
-- 映射：**任一车门开→起落架放下，关门→收起**（原模型 48 通道起落架+襟翼动画采样转换，四扇门动画内容相同；多门状态不一致时以后触发的为准）；**前备箱→座舱盖开启 35°**；后备箱→减速板下偏 50°；转向→翼尖导航灯（左红右绿）；刹车→尾部红灯；倒车→尾部白灯；大灯→机头灯；DRL/雾灯→编队灯；充电口→机身左侧小盖。车轮/刹车场景为空（起落架自带轮）。
-- 驻车默认姿态为起落架放下；车门动画 t=0（关门）为收起姿态、t=1（开门）为放下姿态。
-- 未上车验证：起落架动画枢轴/欧拉角转换、座舱盖铰链位置、贴图 GDST/WebP stex 格式需实车确认。
+## 使用
+
+1. 把本仓库上传到公开 GitHub 仓库（或 fork 上游后把补丁文件覆盖进去）；
+2. 车机「车辆模型」→ 订阅 → 添加你的仓库链接 → 信任；
+3. 模型页下载三个模型之一；
+4. 挂 P 挡点使用。
+
+## 限制
+
+- 仅针对 `Ego/Y/Model_Y_High.tscn` + `Model_Y.gd` 的老款 Y（原厂包 `de19…` / 2026.26.200.11）；
+- 上游模型未经实车验证，灯光/门/箱动画可能和 F1 模型有差异；
+- 切换失败时车辆模型会自动回退原厂；整车重启也会恢复原厂模型。

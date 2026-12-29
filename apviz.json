@@ -3,18 +3,17 @@
  "models": [
   {
    "id": "cybertruck",
-   "name": "Cybertruck 金属A档",
-   "version": "1.3",
-   "author": "Ty / 钢铁侠",
-   "description": "Cybertruck 自车模型：四门、前备箱、尾门、车窗、后视镜、充电口动画，灯光随车机信号。适配 2020 Model 3 Intel MCU2 固件 2025.45.32.1，未上车验证。",
-   "changes": "首版：由 Cybertruck 金属A档包转换为 MCU2-Model-Manager 订阅格式。base_sha256 为占位，连车备份原厂包后替换为实车哈希再发布。",
+   "name": "Cybertruck 金属A档（老款 Model Y）",
+   "version": "1.4-y-old",
+   "author": "Ty / 钢铁侠 / old-Y 适配",
+   "description": "Cybertruck 自车模型：四门、前备箱、尾门、车窗、后视镜、充电口动画，灯光随车机信号。适配 2020 Model 3 Intel MCU2 固件 2025.45.32.1，未上车验证。 适配老款 Model Y：Ego/Y/Model_Y_High.tscn + Model_Y.gd，轮毂固定使用模型自带 Wheel_Pinwheel。",
+   "changes": "老款 Model Y 适配版：仅改自车场景路径/根脚本/local_dir 与 Y 专属根属性，模型本体沿用上游。",
    "requires": {
     "cars": [
-     "MODEL_3"
+     "MODEL_Y"
     ],
     "base_sha256": [
-     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
-     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
     ]
    },
    "root": "models/cybertruck/resources",
@@ -134,11 +133,6 @@
      "path": ".import/wheel_albedo.png-aef90d2e3e94c7d9475b0bfa8e182226.stex",
      "size": 21998,
      "sha256": "6602c1e062c37af5b3871eb72c45737ae5968c54b6cd2eb0570494acf28e44c2"
-    },
-    {
-     "path": "Ego/3/Model_3.tscn",
-     "size": 39540,
-     "sha256": "bcc0c6928c98bb65d7bdf576243c64d50b1fd7e461bde03b1507f8dc249bc23e"
     },
     {
      "path": "Ego/Cybertruck/Brakes_F.tscn",
@@ -824,6 +818,11 @@
      "path": "Ego/Wheels/Wheel_Pinwheel.tscn",
      "size": 512,
      "sha256": "0446d3af4c64c0b800f3c20fd9f8f2ca7bd826f0820fcedd92d2471e43bdd538"
+    },
+    {
+     "path": "Ego/Y/Model_Y_High.tscn",
+     "size": 40160,
+     "sha256": "1a498304f84bae38aded4ad05b8f82859aa4ceab32e7d093758f334a0ee76c9b"
     }
    ],
    "preview": {
@@ -1189,28 +1188,9 @@
       "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
      }
     ],
-    "shots": [
-     {
-      "title": "关闭状态",
-      "path": "models/cybertruck/preview/shot_closed.jpg",
-      "size": 80631,
-      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
-     },
-     {
-      "title": "开门/前后备箱",
-      "path": "models/cybertruck/preview/shot_open.jpg",
-      "size": 85562,
-      "sha256": "e32bc81356a557d7686ce13143f27586c5cc99c578d80ba9e66c737348e8fd60"
-     },
-     {
-      "title": "车轮",
-      "path": "models/cybertruck/preview/shot_wheel.jpg",
-      "size": 75053,
-      "sha256": "5e2684726d85ca75cbb91a5328320c845b9fb5408b7763adf633781544e94486"
-     }
-    ]
+    "shots": []
    },
-   "download_size": 12750685,
+   "download_size": 9025894,
    "shot_titles": {},
    "needs": [
     "Ego/3/Chargeport.material",
@@ -1226,24 +1206,23 @@
     "mobile/scripts/DefrostFront.gd",
     "mobile/scripts/DefrostRear.gd",
     "mobile/scripts/Marker.gd",
-    "mobile/scripts/Vehicles/Model_3.gd",
+    "mobile/scripts/Vehicles/Model_Y.gd",
     "scripts/ChargePortLED.gd"
    ]
   },
   {
    "id": "ae86",
-   "name": "Toyota AE86 Trueno (Initial D)",
-   "version": "1.5",
-   "author": "Flamestroke (CC-BY-4.0) / Ty 转换",
-   "description": "AE86 自车模型：左右车门（后门信号联动同侧前门）、机盖、尾门、充电口动画，翻灯随大灯信号翻起发光，转向/刹车/雾灯/倒车灯随信号。约 9.0 万三角面。源模型 CC-BY-4.0 by Flamestroke。未上车验证。",
-   "changes": "修复贴图导入缓存与 Godot 3.2.2 兼容性（重新导入 7 张贴图）",
+   "name": "Toyota AE86 Trueno (Initial D)（老款 Model Y）",
+   "version": "1.6-y-old",
+   "author": "Flamestroke (CC-BY-4.0) / Ty 转换 / old-Y 适配",
+   "description": "AE86 自车模型：左右车门（后门信号联动同侧前门）、机盖、尾门、充电口动画，翻灯随大灯信号翻起发光，转向/刹车/雾灯/倒车灯随信号。约 9.0 万三角面。源模型 CC-BY-4.0 by Flamestroke。未上车验证。 适配老款 Model Y：Ego/Y/Model_Y_High.tscn + Model_Y.gd，轮毂固定使用模型自带 Wheel_Pinwheel。",
+   "changes": "老款 Model Y 适配版：仅改自车场景路径/根脚本/local_dir 与 Y 专属根属性，模型本体沿用上游。",
    "requires": {
     "cars": [
-     "MODEL_3"
+     "MODEL_Y"
     ],
     "base_sha256": [
-     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
-     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
     ]
    },
    "root": "models/ae86/resources",
@@ -1283,11 +1262,6 @@
      "path": ".import/turnlight.png-076cacd66eb250dfe364a5436ff3b3b1.stex",
      "size": 162572,
      "sha256": "7f330d51247d9fdc5b6eda8745f8a2be7f449f08c882d408c5462967f60faa97"
-    },
-    {
-     "path": "Ego/3/Model_3.tscn",
-     "size": 35451,
-     "sha256": "96d9c1932dc60e68529c26fc2f0f88c73e26eef2565087f51b5753b189d48bf9"
     },
     {
      "path": "Ego/AE86/Brakes_F.tscn",
@@ -1688,6 +1662,11 @@
      "path": "Ego/Wheels/Wheel_Pinwheel.tscn",
      "size": 500,
      "sha256": "14f09b53147136ed5749ca5a8a4d58c6d2a601bb7f40ad8b2cf613735c48cc12"
+    },
+    {
+     "path": "Ego/Y/Model_Y_High.tscn",
+     "size": 36071,
+     "sha256": "40ed18cdd46fcd3f73fab055cdb10355d35a3e2a5d19be49f0e747184d4007df"
     }
    ],
    "preview": {
@@ -2053,28 +2032,9 @@
       "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
      }
     ],
-    "shots": [
-     {
-      "title": "关闭状态",
-      "path": "models/ae86/preview/shot_closed.jpg",
-      "size": 116802,
-      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
-     },
-     {
-      "title": "开门/机盖/尾门/翻灯",
-      "path": "models/ae86/preview/shot_open.jpg",
-      "size": 49945,
-      "sha256": "262fe16855bfc225a9d707c2d72e3aa6c1780e913b7fd860ad3c824b9b7d1a36"
-     },
-     {
-      "title": "侧面",
-      "path": "models/ae86/preview/shot_side.jpg",
-      "size": 29652,
-      "sha256": "d6a903de0a012e7a2b820d27eb1934ca07822072004790cc830963283667776d"
-     }
-    ]
+    "shots": []
    },
-   "download_size": 10985128,
+   "download_size": 12177370,
    "shot_titles": {},
    "needs": [
     "Ego/3/Chargeport.material",
@@ -2090,24 +2050,23 @@
     "mobile/scripts/DefrostFront.gd",
     "mobile/scripts/DefrostRear.gd",
     "mobile/scripts/Marker.gd",
-    "mobile/scripts/Vehicles/Model_3.gd",
+    "mobile/scripts/Vehicles/Model_Y.gd",
     "scripts/ChargePortLED.gd"
    ]
   },
   {
    "id": "harrier-gr7",
-   "name": "Harrier GR7 鹞式战斗机",
-   "version": "1.7",
-   "author": "UraTera (CC BY) / Ty 转换",
-   "description": "鹞式 GR7 自车模型：开门=起落架放下（关门收起）、前备箱=座舱盖开启、后备箱=减速板，转向=翼尖导航灯（左红右绿）、刹车=尾部红灯、倒车=尾部白灯、雾灯=编队灯。约 8.9 万三角面，机长 4.90m/翼展 2.30m 非等比缩放。源模型 CC BY by UraTera。未上车验证。",
-   "changes": "去掉原厂车轮显示：覆盖全部 15 个车轮场景为空占位（飞机不再带特斯拉轮毂）",
+   "name": "Harrier GR7 鹞式战斗机（老款 Model Y）",
+   "version": "1.8-y-old",
+   "author": "UraTera (CC BY) / Ty 转换 / old-Y 适配",
+   "description": "鹞式 GR7 自车模型：开门=起落架放下（关门收起）、前备箱=座舱盖开启、后备箱=减速板，转向=翼尖导航灯（左红右绿）、刹车=尾部红灯、倒车=尾部白灯、雾灯=编队灯。约 8.9 万三角面，机长 4.90m/翼展 2.30m 非等比缩放。源模型 CC BY by UraTera。未上车验证。 适配老款 Model Y：Ego/Y/Model_Y_High.tscn + Model_Y.gd，轮毂固定使用模型自带 Wheel_Pinwheel。",
+   "changes": "老款 Model Y 适配版：仅改自车场景路径/根脚本/local_dir 与 Y 专属根属性，模型本体沿用上游。",
    "requires": {
     "cars": [
-     "MODEL_3"
+     "MODEL_Y"
     ],
     "base_sha256": [
-     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
-     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
     ]
    },
    "root": "models/harrier-gr7/resources",
@@ -2139,11 +2098,6 @@
      "sha256": "87e416a07ac20f3af823f1ab3177fb9f3132c94ec0bd40a12b0131d7aafeb715"
     },
     {
-     "path": "Ego/3/Model_3.tscn",
-     "size": 192874,
-     "sha256": "bb980385d43208c35e60fb8a50c5ab941aeef4bf99ff69a9008c386c66268d90"
-    },
-    {
      "path": "Ego/HarrierGR7/Brakes_F.tscn",
      "size": 232,
      "sha256": "c6e05841b1894b89f9bb4967ee0759fa9e93f69ed7203f3e033a1dd945b32ab8"
@@ -2154,6 +2108,11 @@
      "sha256": "c6e05841b1894b89f9bb4967ee0759fa9e93f69ed7203f3e033a1dd945b32ab8"
     },
     {
+     "path": "Ego/HarrierGR7/Materials/Glass_Fonar.tres",
+     "size": 223,
+     "sha256": "258a00f52f68331fef923a71d0c201356ace203284ccac3278f256d4c0dba616"
+    },
+    {
      "path": "Ego/HarrierGR7/Materials/Glass_Ogon.tres",
      "size": 223,
      "sha256": "a83a60d3dfc91a914b431023673aa11265fdcf1de0598bced60b1635f4e8ce1d"
@@ -2162,11 +2121,6 @@
      "path": "Ego/HarrierGR7/Materials/Glass_Sight.tres",
      "size": 223,
      "sha256": "fd3b5c9159b1dc05f90f1e2296f03de7455b4b46395242e7340458e854f942c4"
-    },
-    {
-     "path": "Ego/HarrierGR7/Materials/Glass_Fonar.tres",
-     "size": 223,
-     "sha256": "258a00f52f68331fef923a71d0c201356ace203284ccac3278f256d4c0dba616"
     },
     {
      "path": "Ego/HarrierGR7/Materials/Hidden.tres",
@@ -2639,11 +2593,6 @@
      "sha256": "5a47284aa2fb44d358551bc5df5c1c824eab821c38ce3bbd8884bc0b8b6fd143"
     },
     {
-     "path": "Ego/Wheels/Wheel_Pinwheel.tscn",
-     "size": 445,
-     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
-    },
-    {
      "path": "Ego/Wheels/Wheel_Apollo.tscn",
      "size": 445,
      "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
@@ -2670,6 +2619,11 @@
     },
     {
      "path": "Ego/Wheels/Wheel_Induction.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Pinwheel.tscn",
      "size": 445,
      "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
     },
@@ -2712,6 +2666,11 @@
      "path": "Ego/Wheels/Wheel_ZeroG.tscn",
      "size": 445,
      "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Y/Model_Y_High.tscn",
+     "size": 193494,
+     "sha256": "8e39d958a5c5337bb1cc7c7e0e4d8c64c45f10575965b7b0c2bf40ec3e5d5327"
     }
    ],
    "preview": {
@@ -3077,28 +3036,9 @@
       "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
      }
     ],
-    "shots": [
-     {
-      "title": "起落架放下",
-      "path": "models/harrier-gr7/preview/shot_closed.jpg",
-      "size": 71141,
-      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
-     },
-     {
-      "title": "起落架收起/座舱盖开启",
-      "path": "models/harrier-gr7/preview/shot_open.jpg",
-      "size": 31101,
-      "sha256": "0a1bcc6c67124890086d0b24fac156e6cdcf28197bb6f2e5ac6d6dc4a838fa8e"
-     },
-     {
-      "title": "俯视",
-      "path": "models/harrier-gr7/preview/shot_top.jpg",
-      "size": 22691,
-      "sha256": "a12740210a8e3cce6896150f6f00d11ed2fbeded53587f89096ab1295f74c356"
-     }
-    ]
+    "shots": []
    },
-   "download_size": 17117041,
+   "download_size": 13761383,
    "shot_titles": {},
    "needs": [
     "Ego/3/Chargeport.material",
@@ -3114,7 +3054,7 @@
     "mobile/scripts/DefrostFront.gd",
     "mobile/scripts/DefrostRear.gd",
     "mobile/scripts/Marker.gd",
-    "mobile/scripts/Vehicles/Model_3.gd",
+    "mobile/scripts/Vehicles/Model_Y.gd",
     "scripts/ChargePortLED.gd"
    ]
   }
